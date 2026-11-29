@@ -8,7 +8,10 @@
 dnd-ai-recap/
 ├── AGENTS.md            # общая структура и правила работы
 ├── README.md            # этот файл: общая информация и оглавление кампаний
-└── chult/               # «Гробница аннигиляции» (Tomb of Annihilation) — текущая кампания
+├── .opencode/           # скилы OpenCode: skills/<id>/SKILL.md, подхватываются автоматически
+├── skills/              # документация по скилам (README.md)
+├── chult/               # «Гробница аннигиляции» (Tomb of Annihilation)
+└── rime_of_the_frostmaiden/ # «Rime of the Frostmaiden» — вторая кампания, правила те же
     ├── .common/         # общие файлы кампании:
     │                    #   summary.md — текущее состояние кампании
     │                    #   sessions.md — индекс сессий
@@ -84,3 +87,22 @@ dnd-ai-recap/
 - [Хроники Чалта: Огненный палец](chult/07/recap.md) — 2025-12-13 (побочная линия: Свет, Тень, Торбен).
 - [Большая биография Торбена](chult/31-2026-10-11/torben.md) — биография Торбена.
 - [История Диего и Фаэлин](chult/11/diego_faelin.md) — история Диего и Фаэлин.
+
+## Кампания «Rime of the Frostmaiden»
+
+- **Источник:** 50 рекапов в [`rime_of_the_frostmaiden/`](rime_of_the_frostmaiden/).
+- **Индекс сессий:** [`sessions.md`](rime_of_the_frostmaiden/.common/sessions.md).
+- **Имена:** [`names.md`](rime_of_the_frostmaiden/.common/names.md).
+- **Текущее состояние:** [`summary.md`](rime_of_the_frostmaiden/.common/summary.md).
+- **Последняя сессия:** [`50-2025-02-27/recap.md`](rime_of_the_frostmaiden/50-2025-02-27/recap.md).
+- **Внешность:** [`appearance.md`](rime_of_the_frostmaiden/.common/image_promt/appearance.md) — локальных картинок пока нет.
+
+Кампания ведётся по тем же правилам, что и «Гробница аннигиляции»: [`AGENTS.md`](AGENTS.md).
+
+## Скилы OpenCode
+
+Скилы проекта лежат в `.opencode/skills/` и подхватываются автоматически. Описание и список — в [`skills/README.md`](skills/README.md).
+
+## Команды OpenCode
+
+- `/new-campaign <путь к папке с рекапами>` — последовательно запускает `add-campaign`, `write-recap-using-subs`, `check-recap` и `check-consistency`, задавая вопросы по ходу. Файл сценария: [`.opencode/commands/new-campaign.md`](.opencode/commands/new-campaign.md).

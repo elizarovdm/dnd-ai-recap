@@ -1,9 +1,9 @@
 ---
-name: consistency-checker
+name: check-consistency
 description: Проверяет согласованность кампании: имена и опасные пары, ссылки и пути, дублирование фактов между summary/sessions/names/site и recap-файлами. Использовать перед коммитом или после больших правок.
 ---
 
-# consistency-checker — проверка согласованности
+# check-consistency — проверка согласованности
 
 ## Когда использовать
 

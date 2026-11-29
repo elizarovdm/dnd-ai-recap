@@ -1,18 +1,24 @@
 # Скилы для dnd-ai-recap
 
-Набор скилов для работы с репозиторием пересказов D&D 5e (Tomb of Annihilation).
+Набор скилов для работы с репозиторием пересказов D&D 5e (Tomb of Annihilation) и добавления новых кампаний.
 
 ## Созданные скилы
 
 | Скил | Файл | Назначение | Статус |
 |---|---|---|---|
-| `recap-author` | `skills/recap-author/SKILL.md` | написание/правка пересказа сессии из субтитров | ✅ создан |
-| `state-updater` | `skills/state-updater/SKILL.md` | обновление общих файлов кампании | ✅ создан |
-| `consistency-checker` | `skills/consistency-checker/SKILL.md` | проверка согласованности имён, ссылок, дублей, противоречий | ✅ создан |
-| `session-scaffolder` | `skills/session-scaffolder/SKILL.md` | каркас новой сессии | ✅ создан |
-| `source-verifier` | `skills/source-verifier/SKILL.md` | сверка пересказа с сырыми субтитрами | ✅ создан |
+| `write-recap-using-subs` | `.opencode/skills/write-recap-using-subs/SKILL.md` | написание/правка пересказа сессии из субтитров | ✅ подключён |
+| `state-updater` | `.opencode/skills/state-updater/SKILL.md` | обновление общих файлов кампании | ✅ подключён |
+| `check-consistency` | `.opencode/skills/check-consistency/SKILL.md` | проверка согласованности имён, ссылок, дублей, противоречий | ✅ подключён |
+| `add-empty-session` | `.opencode/skills/add-empty-session/SKILL.md` | каркас новой сессии | ✅ подключён |
+| `add-campaign` | `.opencode/skills/add-campaign/SKILL.md` | новая кампания из готовой папки с рекапами, по правилам `AGENTS.md` и `chult/` | ✅ подключён |
+| `check-recap` | `.opencode/skills/check-recap/SKILL.md` | сверка пересказа с сырыми субтитрами | ✅ подключён |
 
 ## Подключение
 
-- пользовательский уровень: `~/.config/opencode/skills/<name>/SKILL.md`;
-- проектный уровень: папка `skills/` в корне репозитория + путь в `skills`-поле конфига (`opencode.json(c)` / `.opencode/opencode.json(c)`), см. https://opencode.ai/docs/config.
+Скилы лежат в `.opencode/skills/` и подхватываются OpenCode автоматически: отдельный `opencode.json(c)` для этого не нужен. ID скила — имя его папки, например `write-recap-using-subs`.
+
+OpenCode показывает агенту только имя и `description` из frontmatter; при нужной задаче агент сам загружает текст скила через инструмент `skill`. Вызвать скилл вручную можно, упомянув его в промпте: `@write-recap-using-subs`.
+
+Новый скилл: добавьте папку `<id>/SKILL.md` в `.opencode/skills/` и заполните `description` во frontmatter. Не ставьте `metadata.opencode/autoinvoke: false` — иначе агент не увидит скилл в списке.
+
+Корневая папка `skills/` больше не используется для загрузки: здесь осталась только эта документация.

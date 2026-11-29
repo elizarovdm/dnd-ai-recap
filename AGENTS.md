@@ -8,7 +8,10 @@
 dnd-ai-recap/
 ├── AGENTS.md            # эта инструкция: общая структура и правила работы
 ├── README.md            # этот файл: общая информация и оглавление кампаний
-└── chult/               # основная кампания: «Гробница аннигиляции» (Tomb of Annihilation)
+├── .opencode/           # скилы OpenCode: skills/<id>/SKILL.md, подхватываются автоматически
+├── skills/              # документация по скилам (README.md)
+├── chult/               # кампания: «Гробница аннигиляции» (Tomb of Annihilation)
+└── rime_of_the_frostmaiden/ # кампания: «Rime of the Frostmaiden»; правила те же, что в этом файле
     ├── .common/         # общие файлы кампании:
     │                    #   summary.md — текущее состояние кампании
     │                    #   sessions.md — индекс сессий

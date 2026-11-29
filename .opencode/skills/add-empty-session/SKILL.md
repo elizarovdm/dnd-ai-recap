@@ -1,9 +1,9 @@
 ---
-name: session-scaffolder
+name: add-empty-session
 description: Создаёт каркас новой сессии в кампании: папку NN/ или NN-YYYY-MM-DD/, файл recap.md и сырые субтитры recap_raw.md/recap_raw2.md. Использовать при начале работы над ещё не описанной сессией.
 ---
 
-# session-scaffolder — каркас новой сессии
+# add-empty-session — каркас новой сессии
 
 ## Когда использовать
 
