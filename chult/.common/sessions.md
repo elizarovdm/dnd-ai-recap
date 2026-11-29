@@ -132,6 +132,7 @@
 - [`summary.md`](summary.md) — главная сводка состояния; читать первой.
 - [`site.md`](site.md) — снимок данных кампании с сайта NextGen (`ngrpg.ru/dnd/campaigns/4`): персонажи, фракции, квесты, статьи, сессии, магазин. Сверочный источник.
 - [`promt.md`](promt.md) — старые промты для генерации и визуальные описания персонажей.
+- [`image_promt/appearance.md`](image_promt/appearance.md) — актуальные описания внешности и промты для генерации всех персонажей; картинки — в подпапках `image_promt/<имя>/img.*`.
 - [`stories/green_dragon.md`](../.stories/green_dragon.md) — лорная история про зелёного дракона.
 - [`stories/zandar%20notes.md`](../.stories/zandar%20notes.md) — записки Зандара.
 - [`stories/diary_shadow/diary1.md`](../.stories/diary_shadow/diary1.md) — дневник Тени.

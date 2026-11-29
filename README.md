@@ -15,6 +15,7 @@ dnd-ai-recap/
     │                    #   names.md    — канонические имена и опасные пары
     │                    #   promt.md    — старые промты и визуальные описания
     │                    #   site.md     — снимок данных кампании с сайта NextGen
+    │                    #   image_promt/ — внешность персонажей и промты: appearance.md, картинки <имя>/img.*
     ├── 01/ … 33-/       # папки сессий конкретной кампании (формат NN или NN-YYYY-MM-DD)
     ├── .stories/        # лорные вставки и дневники
     └── ...
@@ -34,6 +35,7 @@ dnd-ai-recap/
 - [`chult/.common/summary.md`](chult/.common/summary.md) — текущее состояние кампании.
 - [`chult/.common/sessions.md`](chult/.common/sessions.md) — индекс сессий.
 - [`chult/.common/names.md`](chult/.common/names.md) — канонические имена и опасные пары.
+- [`chult/.common/image_promt/appearance.md`](chult/.common/image_promt/appearance.md) — внешность персонажей и промты для генерации; картинки — в подпапках этой же папки.
 - [`chult/.common/site.md`](chult/.common/site.md) — снимок данных кампании с сайта NextGen.
 - [`chult/33-2026-11-27/recap.md`](chult/33-2026-11-27/recap.md) — последняя сессия.
 

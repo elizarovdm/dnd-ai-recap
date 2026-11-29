@@ -1,3 +1,4 @@
+> **Актуальные описания внешности и промты персонажей:** [`.common/image_promt/appearance.md`](.common/image_promt/appearance.md). Файл ниже — старые рабочие описания; при расхождении использовать новый.
 
 Ознакомься с правилами написания промтов:
 https://alice.yandex.ru/support/ru/assistant/chat/how-write-prompts#how-to-write
