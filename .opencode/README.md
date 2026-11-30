@@ -13,6 +13,7 @@
 | `add-campaign` | `.opencode/skills/add-campaign/SKILL.md` | новая кампания из готовой папки с рекапами, по правилам `AGENTS.md` и `chult/` | ✅ подключён |
 | `check-recap` | `.opencode/skills/check-recap/SKILL.md` | сверка пересказа с сырыми субтитрами | ✅ подключён |
 | `add-recap-from-vk` | `.opencode/skills/add-recap-from-vk/SKILL.md` | выгрузка полного рекапа из статьи VK с локальными картинками и обновлением общих файлов | ✅ подключён |
+| `fact` | `.opencode/skills/fact/SKILL.md` | поиск конкретного факта по кампании; если нет в пересказах — предложить поиск на ngrpg.ru | ✅ подключён |
 
 ## Подключение
 
