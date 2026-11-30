@@ -40,6 +40,7 @@ dnd-ai-recap/
 - [`chult/.common/names.md`](chult/.common/names.md) — канонические имена и опасные пары.
 - [`chult/.common/image_promt/appearance.md`](chult/.common/image_promt/appearance.md) — внешность персонажей и промты для генерации; картинки — в подпапках этой же папки.
 - [`chult/.common/site.md`](chult/.common/site.md) — снимок данных кампании с сайта NextGen.
+- [`chult/.common/quests.md`](chult/.common/quests.md) — текущие и выполненные задания: по пересказам и квест-лог сайта, с расхождениями статусов.
 - [`chult/33-2026-11-27/recap.md`](chult/33-2026-11-27/recap.md) — последняя сессия.
 
 ## Оглавление кампании: «Гробница аннигиляции»
