@@ -120,3 +120,4 @@ dnd-ai-recap/
 
 - `/new-campaign <путь к папке с рекапами>` — последовательно запускает `add-campaign`, `write-recap-using-subs`, `check-recap` и `check-consistency`, задавая вопросы по ходу. Файл сценария: [`.opencode/commands/new-campaign.md`](.opencode/commands/new-campaign.md).
 - `/new-session <путь к папке сессии>` — пишет рекап по субтитрам, проверяет его через `check-consistency` и `check-recap`, исправляет замечания, обновляет состояние кампании и квесты на сайте. Файл сценария: [`.opencode/commands/new-session.md`](.opencode/commands/new-session.md).
+- `/copy-campaign-from-vk <папка кампании или ссылка VK>` — выгружает все рекапы кампании из VK, связывает их ссылками «предыдущий/следующий», проверяет, обновляет общие файлы и добавляет оглавление в README. Файл сценария: [`.opencode/commands/copy-campaign-from-vk.md`](.opencode/commands/copy-campaign-from-vk.md).
