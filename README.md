@@ -11,6 +11,7 @@ dnd-ai-recap/
 ├── .opencode/           # скилы OpenCode: skills/<id>/SKILL.md, подхватываются автоматически
 ├── skills/              # документация по скилам (README.md)
 ├── chult/               # «Гробница аннигиляции» (Tomb of Annihilation)
+├── dragon_heist/        # «Драконий куш» — каркас кампании, рекапов пока нет
 └── rime_of_the_frostmaiden/ # «Rime of the Frostmaiden» — вторая кампания, правила те же
     ├── .common/         # общие файлы кампании:
     │                    #   summary.md — текущее состояние кампании
@@ -100,6 +101,17 @@ dnd-ai-recap/
 
 Кампания ведётся по тем же правилам, что и «Гробница аннигиляции»: [`AGENTS.md`](AGENTS.md).
 
+## Кампания «Драконий куш» (Dragon Heist)
+
+- **Система:** D&D 5e (2024).
+- **Статус:** создан каркас; рекапов и сессий пока нет.
+- **Текущее состояние:** [`summary.md`](dragon_heist/.common/summary.md).
+- **Индекс сессий:** [`sessions.md`](dragon_heist/.common/sessions.md).
+- **Имена:** [`names.md`](dragon_heist/.common/names.md).
+- **Внешность:** [`appearance.md`](dragon_heist/.common/image_promt/appearance.md) — описаний и картинок пока нет.
+
+Кампания ведётся по тем же правилам, что и «Гробница аннигиляции»: [`AGENTS.md`](AGENTS.md).
+
 ## Скилы OpenCode
 
 Скилы проекта лежат в `.opencode/skills/` и подхватываются автоматически. Описание и список — в [`skills/README.md`](skills/README.md).
@@ -107,3 +119,4 @@ dnd-ai-recap/
 ## Команды OpenCode
 
 - `/new-campaign <путь к папке с рекапами>` — последовательно запускает `add-campaign`, `write-recap-using-subs`, `check-recap` и `check-consistency`, задавая вопросы по ходу. Файл сценария: [`.opencode/commands/new-campaign.md`](.opencode/commands/new-campaign.md).
+- `/new-session <путь к папке сессии>` — пишет рекап по субтитрам, проверяет его через `check-consistency` и `check-recap`, исправляет замечания, обновляет состояние кампании и квесты на сайте. Файл сценария: [`.opencode/commands/new-session.md`](.opencode/commands/new-session.md).

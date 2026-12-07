@@ -11,6 +11,7 @@ dnd-ai-recap/
 ├── .opencode/           # скилы OpenCode: skills/<id>/SKILL.md, подхватываются автоматически
 ├── skills/              # документация по скилам (README.md)
 ├── chult/               # кампания: «Гробница аннигиляции» (Tomb of Annihilation)
+├── dragon_heist/        # кампания: «Драконий куш»; каркас, рекапов пока нет
 └── rime_of_the_frostmaiden/ # кампания: «Rime of the Frostmaiden»; правила те же, что в этом файле
     ├── .common/         # общие файлы кампании:
     │                    #   summary.md — текущее состояние кампании
