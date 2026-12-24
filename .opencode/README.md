@@ -10,6 +10,8 @@
 | `state-updater` | `.opencode/skills/state-updater/SKILL.md` | обновление общих файлов кампании | ✅ подключён |
 | `check-consistency` | `.opencode/skills/check-consistency/SKILL.md` | проверка согласованности имён, ссылок, дублей, противоречий | ✅ подключён |
 | `add-empty-session` | `.opencode/skills/add-empty-session/SKILL.md` | каркас новой сессии | ✅ подключён |
+| `new-image` | [SKILL.md](skills/new-image/SKILL.md) | `@new-image` — иллюстрация сцены по образам героев из `appearance.md` с сохранением в папку сессии | ✅ подключён |
+| `new-fact` | [SKILL.md](skills/new-fact/SKILL.md) | `@new-fact` — записать факт текущей игры в `facts.md` для будущего рекапа | ✅ подключён |
 | `add-campaign` | `.opencode/skills/add-campaign/SKILL.md` | новая кампания из готовой папки с рекапами, по правилам `AGENTS.md` и `chult/` | ✅ подключён |
 | `check-recap` | `.opencode/skills/check-recap/SKILL.md` | сверка пересказа с сырыми субтитрами | ✅ подключён |
 | `add-recap-from-vk` | `.opencode/skills/add-recap-from-vk/SKILL.md` | выгрузка полного рекапа из статьи VK с локальными картинками и обновлением общих файлов | ✅ подключён |
